@@ -3,6 +3,9 @@
   "private": true,
   "type": "module",
   "packageManager": "pnpm@12.8.1",
+  "engines": {
+    "node": ">=22.13"
+  },
   "scripts": {
     "lint": "eslint . && knip",
     "typecheck": "tsc --noEmit",
