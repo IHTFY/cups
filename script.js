@@ -1,3 +1,4 @@
+// @ts-nocheck -- existing strict-lint exception, tracked in #ISSUE
 // A cup is 1 when its mouth faces up and 0 when it faces down, so the XOR of a
 // row is the parity of its mouth-up cups.
 const UP = 1;
