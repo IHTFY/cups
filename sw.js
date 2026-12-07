@@ -1,4 +1,4 @@
-// @ts-nocheck -- existing strict-lint exception, tracked in #ISSUE
+// @ts-nocheck -- existing strict-lint exception, tracked in #45
 // Network first, so an online player always gets the newest files; the cache only answers offline.
 // Bump CACHE when this list changes, so the old cache is deleted on activate.
 const CACHE = 'cups-v1';
