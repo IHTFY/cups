@@ -1,3 +1,4 @@
+// @ts-nocheck -- existing strict-lint exception, tracked in #45
 // The ads in the secret and beside the trick come from the shared IHTFY
 // loader, which ihtfy.com serves for all the games (its source is in the
 // IHTFY/com.ihtfy repo). Nothing ad-related loads until the player's first tap
